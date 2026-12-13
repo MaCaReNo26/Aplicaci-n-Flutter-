@@ -43,4 +43,15 @@ class SensorLocationService {
       return sqrt(event.x * event.x + event.y * event.y + event.z * event.z);
     });
   }
+
+  Stream<double> compassHeadingStream() {
+    return magnetometerEventStream().map((event) {
+      final angleRad = atan2(event.y, event.x);
+      double degrees = angleRad * (180 / pi);
+      if (degrees < 0) {
+        degrees += 360;
+      }
+      return degrees;
+    });
+  }
 }

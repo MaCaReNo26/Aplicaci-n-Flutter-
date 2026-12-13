@@ -137,7 +137,7 @@ Durante el desarrollo se utilizó asistencia de inteligencia artificial como apo
 
 ## 8. Capturas de Pantalla en Dispositivo Físico
 
-| Pantalla Principal (Seguridad) | Opciones de Simulación y GPS |
+| Pantalla Principal (Seguridad) | Bitacóra |
 |:---:|:---:|
 | <img src="https://github.com/user-attachments/assets/7da2a137-ce77-49fb-b9fc-73fd5bc5e8f5" width="160" alt="Pantalla principal de seguridad" /> | <img src="https://github.com/user-attachments/assets/dc7c114f-ecb0-49e7-9613-3fcc301daed1" width="160" alt="Opciones de simulación y GPS" /> |
 
